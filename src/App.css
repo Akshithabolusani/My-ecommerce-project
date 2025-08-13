@@ -1,0 +1,238 @@
+/* src/styles/.css */
+
+.product-section {
+  margin-bottom: 10px;
+  padding: 1px;
+  background-color: rgb(241, 247, 247); /* ✅ Section background */
+  border-radius: 10px;
+  
+}
+.product-component {
+  /* font-size: 14px;
+  font-family: sans-serif; */
+  margin-bottom: 5px;
+  border-bottom: 2px solid #ccc;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr  ));
+  gap: 5px;
+}
+
+.product-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 5px;
+  text-align: center;
+}
+
+.product-item img {
+  width: 80%;
+  height: 100px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.product-item h4 {
+  font-size: 10px;
+  margin: 10px 0 5px;
+}
+
+.product-item p {
+  margin: 4px 0;
+  font-size: 10px;
+}
+.product-card{
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 5px;
+  font-size: 10px;
+  font-family: sans-serif;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.product-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+/* // this stling for product.jsx */
+/* Product.jsx Specific - Flex Layout for Featured Products */
+/* Products.css */
+/* 
+.product-section {
+  background-color: azure;
+  padding: 20px;
+  max-width: 1600px;
+  margin: auto;
+}
+
+.product-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+  padding: 16px;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-img {
+  height: 60px;
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 5px;
+  border-radius: 4px;
+}
+
+.card-description {
+  font-size: 0.6rem;
+  color: #555;
+  height: 30px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.add-to-cart-btn {
+  margin-top: 5px;
+  font-size: 0.6rem;
+  padding: 4px 6px;
+  background-color: royalblue;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+  background-color: darkblue;
+} */
+.custom-card {
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.custom-card:hover {
+  transform: scale(1.03);
+}
+
+.custom-img {
+  height: 80px;
+  object-fit: cover;
+  border-radius: 5px 5px 0 0;
+}
+
+.custom-title {
+  font-size: 0.7rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.custom-price {
+  font-size: 0.65rem;
+}
+/*********** Loginpage  styling*******/
+
+ .loginpage {
+  width:30%;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #f8f9fa;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+ .loginpage h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  background: linear-gradient(to right, #4a00e0, #e60073);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+
+.loginpage label {
+  font-weight: bold;
+  color: #495057;
+}
+
+ .loginpage input{
+  width:100%;
+  padding:5px;
+  margin-bottom: 15px;
+    border: rgb(197, 192, 192) solid;
+  border-radius: 2px;
+
+ }
+
+.loginpage input:focus {
+  border-color: #80bdff;
+  background-color: #e9f5ff;
+}
+
+.loginpage button {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(to right, #4a00e0, #e60073);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.loginpage button:hover {
+  background-color: #157347;
+}
+/* app.jsx */
+.app-container h3{
+  background-color: #23415f;
+ color: white;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.loginpage input[type="checkbox"] {
+  vertical-align: middle;
+  margin-right: 2px;
+}
+/* Add this to your App.css file */
+.remember-me-container {
+  display: inline-flex; /* Use flexbox for alignment */
+  align-items: center; /* Vertically center items */
+  gap: 6px; /* Add some space between the checkbox and text */
+  margin-bottom: 15px; /* Maintain consistent spacing with other form elements */
+}
