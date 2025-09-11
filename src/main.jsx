@@ -8,7 +8,6 @@ import Smartphones from './features/Smartphones.jsx'
 import Fragrances from './features/Fragrances'
 import Laptops from './features/Laptops.jsx'
 import Groceries from './features/Groceries.jsx'
-import Home from './features/home.jsx'
 import Cart from './features/cart/Cart'; 
 import Loginform from './features/Loginform.jsx'
 import AppProduct from './AppProduct.jsx'
@@ -21,6 +20,7 @@ import {
 import Products from './features/Products.jsx'
 import ProductDetail from './features/ProductDetail.jsx'
 import SignupForm from './features/Signupform.jsx'
+// import Home from './features/Home.jsx'
 
 <Products></Products>
 
@@ -31,12 +31,12 @@ const router = createBrowserRouter([
     element: <App />,
     
     children: [
-       {
-         index: true,
-        // path: '/home', // ✅ important: no leading slash!
-        element: <Home />,
+      //  {
+      //    index: true,
+      //   // path: '/home', // ✅ important: no leading slash!
+      //   element: <Home />,
        
-      },
+      // },
       {
         path: 'smartphones', // ✅ important: no leading slash!
         element: <Smartphones />,
