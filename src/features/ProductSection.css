@@ -1,0 +1,136 @@
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px; /* space between cards */
+  padding: 20px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  height: 360px;
+  width: 100%;   /* ✅ makes card fit grid cell */
+  max-width: 250px;
+  margin: auto;
+}
+
+
+.product-card img {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  margin: 0 auto 10px auto;
+}
+
+/* Fix title so it never pushes the button */
+.product-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #212121;
+  margin: 5px 0;
+  min-height: 40px;        /* Reserve fixed space */
+  max-height: 40px;        /* Prevent overflow */
+  line-height: 20px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;   /* Max 2 lines */
+  -webkit-box-orient: vertical;
+}
+
+.product-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #212121;
+  margin: 5px 0 10px 0;
+}
+
+/* Keeps the button at bottom always */
+.product-actions {
+  margin-top: auto;
+}
+
+/* Add to Cart button */
+.btn-cart {
+  background-color: #fb641b;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.btn-cart:hover {
+  background-color: #e65a16;
+}
+
+/* Go to Cart button */
+.btn-go-cart {
+  background-color: #2874f0;
+  border: none;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.3s ease;
+}
+
+.btn-go-cart:hover {
+  background-color: #1a5bb8;
+}
+.product-link {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.product-link:hover .product-title {
+  color: #2874f0; /* Flipkart blue on hover */
+}
+.product-list {
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+  justify-content: center;
+  align-items: stretch;
+}
+
+/* Desktop: 4-5 cards per row */
+@media (min-width: 1024px) {
+  .product-list {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
+/* Tablet: 2-3 cards per row */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .product-list {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+}
+
+/* Mobile: 1-2 cards per row */
+@media (max-width: 767px) {
+  .product-list {
+    
+    gap: 10px;
+    padding: auto;
+  }
+}

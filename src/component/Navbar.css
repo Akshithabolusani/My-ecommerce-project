@@ -35,23 +35,77 @@
   align-items: center;
 }
 
-/* 🔽 Responsive styles for smaller screens */
+/* Desktop-only wrapper */
+.desktop-only {
+  display: flex;
+  gap: 20px; /* spacing between links */
+}
+
+/* 🔽 Mobile styles */
 @media (max-width: 768px) {
-  .nav-links {
+  .desktop-only {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    margin-left: auto;
+  }
+
+  .dropdown-menu {
+    display: none;
     flex-direction: column;
-    align-items: flex-start;
+    background: #444;
+    width: 100%;
+    padding: 10px;
     gap: 10px;
     margin-top: 10px;
+    position: absolute; /* ensures menu appears over content */
+    top: 60px; /* adjust based on navbar height */
+    left: 0;
+    z-index: 1000; /* above other elements */
+    border-radius: 5px;
   }
 
-  .nav-buttons,
-  .cart-login {
+  .dropdown-menu.show {
+    display: flex;
+  }
+
+  .dropdown-menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 4px;
+  }
+
+  .dropdown-menu a:hover {
+    background: #555;
+  }
+
+  .search-box {
+    display: flex;
     flex-direction: column;
-    align-items: flex-start;
+    gap: 5px;
+    width: 100%;
   }
 
-  .btn {
+  .search-box input,
+  .search-box button {
     width: 100%;
-    text-align: left;
+  }
+}
+
+/* Hide mobile dropdown and hamburger on desktop */
+@media (min-width: 769px) {
+  .menu-toggle {
+    display: none;
+  }
+  .dropdown-menu {
+    display: none !important;
   }
 }

@@ -11,6 +11,7 @@ import Groceries from './features/Groceries.jsx'
 import Home from './features/home.jsx'
 import Cart from './features/cart/Cart'; 
 import Loginform from './features/Loginform.jsx'
+import AppProduct from './AppProduct.jsx'
 import {
   createBrowserRouter,
   RouterProvider,
@@ -19,6 +20,7 @@ import {
 } from "react-router-dom";
 import Products from './features/Products.jsx'
 import ProductDetail from './features/ProductDetail.jsx'
+import SignupForm from './features/Signupform.jsx'
 
 <Products></Products>
 
@@ -60,9 +62,14 @@ const router = createBrowserRouter([
              element: <Loginform /> 
             },
             {
+              path:'signup',
+              element:<SignupForm/>
+            },
+            {
                 path: "products/:id",     // dynamic product route
                element: <ProductDetail />, // component to show 1 product
             }
+
     ],
   },
 ]);
